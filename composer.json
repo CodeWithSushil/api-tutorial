@@ -13,7 +13,7 @@
         "firebase/php-jwt": "^7.2"
     },
     "require-dev": {
-        "phpstan/phpstan": "^2.3",
+        "phpstan/phpstan": "^2.4",
         "phpstan/extension-installer": "^1.4",
         "phpunit/phpunit": "^13.4",
         "tomasvotruba/type-coverage": "^2.5",
