@@ -17,7 +17,7 @@
         "phpstan/extension-installer": "^1.4",
         "phpunit/phpunit": "^13.4",
         "tomasvotruba/type-coverage": "^2.5",
-        "laravel/pint": "^1.32"
+        "laravel/pint": "^1.33"
     },
     "license": "MIT",
     "autoload": {
